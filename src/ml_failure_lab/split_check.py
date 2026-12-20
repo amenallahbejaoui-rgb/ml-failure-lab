@@ -148,9 +148,7 @@ def check_split(
         train_labels,
         latest_train,
         earliest_train,
-    ) = read_rows(
-        train_path, columns, time_column, label_column, normalize_features
-    )
+    ) = read_rows(train_path, columns, time_column, label_column, normalize_features)
 
     (
         test_rows,
@@ -160,9 +158,7 @@ def check_split(
         test_labels,
         latest_test,
         earliest_test,
-    ) = read_rows(
-        test_path, columns, time_column, label_column, normalize_features
-    )
+    ) = read_rows(test_path, columns, time_column, label_column, normalize_features)
 
     shared = train_ids & test_ids
     feature_overlap = None
